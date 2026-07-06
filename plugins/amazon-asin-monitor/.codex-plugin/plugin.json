@@ -1,0 +1,25 @@
+{
+  "name": "amazon-asin-monitor",
+  "version": "0.1.0+codex.20260706075902",
+  "description": "Deploy and run a local Amazon ASIN frontend daily monitor with Codex scheduling.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Amazon ASIN Monitor",
+    "shortDescription": "Daily Amazon ASIN frontend checks from Excel inputs.",
+    "longDescription": "Deploys and runs a Windows-local Amazon ASIN frontend inspection workflow using Python, Playwright, openpyxl, and Pillow. It scans desktop ASIN workbooks, writes embedded-image Excel reports, maintains baselines, and uses Codex scheduled automation instead of Windows Task Scheduler.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "\u90e8\u7f72 ASIN \u524d\u53f0\u6bcf\u65e5\u5de1\u68c0",
+      "\u8fd0\u884c\u4eca\u5929\u7684 ASIN \u68c0\u67e5",
+      "\u68c0\u67e5 ASIN \u5de1\u68c0\u8f93\u51fa\u662f\u5426\u5408\u683c"
+    ]
+  }
+}

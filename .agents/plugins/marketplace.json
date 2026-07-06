@@ -1,0 +1,20 @@
+{
+  "name": "pcazheng",
+  "interface": {
+    "displayName": "pcazheng Plugins"
+  },
+  "plugins": [
+    {
+      "name": "amazon-asin-monitor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amazon-asin-monitor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
